@@ -8,7 +8,7 @@ This portfolio showcases my background, education, technical skills, projects, a
 
 ## 🌐 Portfolio Preview
 
-![Personal Portfolio Preview](assets/portfolio-preview.webp)
+![Personal Portfolio Preview](assets/portfolio-preview.jpg)
 
 ## 🚀 Website Features
 
